@@ -30,6 +30,8 @@ menu at the top right.
 
 ## Deploying to GitHub Pages
 
+The live site is built from `claude/inspiring-hamilton-13gore`. Select that branch when running the Pages workflow.
+
 1. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** (one time).
 2. Run **Actions → Deploy to GitHub Pages → Run workflow**. It only runs when started by hand. It tests, builds and
    publishes `dist/`.
