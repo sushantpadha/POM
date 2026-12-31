@@ -23,6 +23,7 @@ export function DemoChooser() {
             A prototype for putting what you believe, what you think is right, what matters most to you, who you are and what you want into words. Everything stays in this browser. AI is off unless you turn it on, and then only uses a model on your own computer.
             You can switch later from the menu at the top right.
           </p>
+          <p className="chooser-desktop-note">Open this on a desktop with a window at least 1100 px wide to use the map and notes side by side.</p>
           <div className="chooser-grid">
             <button className="chooser-card" onClick={() => chooseProfile('fresh')}>
               <h3>Start fresh</h3>

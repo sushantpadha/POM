@@ -11,7 +11,11 @@ It is a prototype from the group's writeups. [`PLAN_V2.md`](PLAN_V2.md) is the p
 - AI is **off** by default. When turned on, it only uses a model on your own computer through Ollama.
 - Nothing is scored. Items are our own wording; none is a validated instrument.
 
-## Running it
+[Try the prototype](https://sushantpadha.github.io/POM/) on a desktop and choose **Look at a sample** to see how a few months of answers and check-ins fit together.
+
+## Running it locally
+
+Use Node.js 22, the version used by the Pages build.
 
 ```bash
 npm install
@@ -32,6 +36,8 @@ monthly check-ins. You can switch from the menu at the top right.
 The layout is for desktop and needs a width of 1100 px or more.
 
 ## Deploying to GitHub Pages
+
+The live site is built from `claude/inspiring-hamilton-13gore`. Select that branch when running the Pages workflow.
 
 1. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** (one time).
 2. Run **Actions → Deploy to GitHub Pages → Run workflow**. It only runs when started by hand. It tests, builds and
