@@ -10,7 +10,11 @@ The prototype has no backend, no accounts and **no AI service**:
 - Potential tensions and retake suggestions are fixed rules applied to your actual answers.
 - Everything is stored in the browser's `localStorage`.
 
-## Running it
+[Try the prototype](https://sushantpadha.github.io/POM/) on a desktop and choose **Look at a sample** to see how a few months of answers and check-ins fit together.
+
+## Running it locally
+
+Use Node.js 22, the version used by the Pages build.
 
 ```bash
 npm install

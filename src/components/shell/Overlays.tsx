@@ -21,6 +21,7 @@ export function DemoChooser() {
             A prototype for putting your ethics, worldview and long-term goals into words. It uses no AI service, and
             everything stays in this browser. You can switch later from the menu at the top right.
           </p>
+          <p className="chooser-desktop-note">Open this on a desktop with a window at least 1100 px wide to use the map and notes side by side.</p>
           <div className="chooser-grid">
             <button className="chooser-card" onClick={() => chooseProfile('fresh')}>
               <h3>Start fresh</h3>

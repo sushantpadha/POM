@@ -542,6 +542,13 @@ textarea.input:focus, input.input:focus { border-color: var(--accent); }
 @keyframes toast-in { from { transform: translateY(8px); opacity: 0; } }
 .chooser { width: 640px; }
 .chooser-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.chooser-desktop-note { display: none; }
+@media (max-width: 1099px) {
+  .chooser-desktop-note { display: block; }
+}
+@media (max-width: 560px) {
+  .chooser-grid { grid-template-columns: 1fr; }
+}
 .chooser-card { padding: 16px; border-radius: var(--radius-lg); border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 6px; color: var(--text); }
 .chooser-card:hover { border-color: var(--accent); background: var(--accent-soft); }
 .chooser-card h3 { margin: 4px 0 0; font-size: 14.5px; font-weight: 600; }
